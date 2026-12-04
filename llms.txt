@@ -1,0 +1,24 @@
+# Nuco Games
+
+> Nuco Games is a mobile game studio based in Türkiye that develops and publishes original free-to-play games for Android and iOS phones and tablets.
+
+Every game is made in-house, from the first idea to launch: game design, code, art, sound, story and testing. No two of our games share rules, levels or a story.
+
+- Puzzle games with real decisions: Hundreds of levels, new rules that keep arriving and difficulty that keeps rising, so every move asks you to think.
+- Real-time sports and action: Fast games that reward timing and skill, tuned frame by frame for touch screens.
+- 2D and 3D worlds: Painted 2D scenes and full 3D worlds, each in a visual style of its own.
+- Games with a story: Every game has a story, told through short animated scenes as you play.
+
+## Games
+
+- [Gatelith](https://nucoos.com/games/gatelith/): Gatelith is a calm, satisfying sliding block puzzle set in a torch-lit temple of painted stone. Out now on Google Play.
+
+## Studio
+
+- [About Nuco Games](https://nucoos.com/#about)
+- [Press kit](https://nucoos.com/press/)
+- [Privacy policy](https://nucoos.com/privacy/)
+- [Terms of service](https://nucoos.com/terms/)
+- Contact: support@nucoos.com
+- https://www.youtube.com/@nuco-games
+- https://play.google.com/store/apps/developer?id=Nuco+Games
