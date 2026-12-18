@@ -12,7 +12,7 @@ Every game is made in-house, from the first idea to launch: game design, code, a
 ## Games
 
 - [FlipGoal](https://nucoos.com/games/flipgoal/): FlipGoal is football pinball on a vertical pitch. Out now on Google Play and the App Store.
-- [Gatelith](https://nucoos.com/games/gatelith/): Gatelith is a calm, satisfying sliding block puzzle set in a torch-lit temple of painted stone. Out now on Google Play.
+- [Gatelith](https://nucoos.com/games/gatelith/): Gatelith is a calm, satisfying sliding block puzzle set in a torch-lit temple of painted stone. Out now on Google Play and the App Store.
 
 ## Studio
 
