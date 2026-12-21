@@ -2,7 +2,7 @@
 
 > Nuco Games is a mobile game studio based in Türkiye that develops and publishes original free-to-play games for Android and iOS phones and tablets.
 
-Every game is made in-house, from the first idea to launch: game design, code, art, sound, story and testing. No two of our games share rules, levels or a story.
+Every game is made in-house, from the first idea to launch, by the studio's own departments: game design, programming, art and animation, sound, story, localisation, quality testing and publishing. No two of our games share rules, levels or a story.
 
 - Puzzle games with real decisions: Hundreds of levels, new rules that keep arriving and difficulty that keeps rising, so every move asks you to think.
 - Real-time sports and action: Fast games that reward timing and skill, tuned frame by frame for touch screens.
@@ -13,6 +13,7 @@ Every game is made in-house, from the first idea to launch: game design, code, a
 
 - [Gatelith](https://nucoos.com/games/gatelith/): Gatelith is a calm, satisfying sliding block puzzle set in a torch-lit temple of painted stone. Out now on Google Play and the App Store.
 - [FlipGoal](https://nucoos.com/games/flipgoal/): FlipGoal is football pinball on a vertical pitch. Out now on Google Play and the App Store.
+- [Rallybeat](https://nucoos.com/games/rallybeat/): Rallybeat is a fast 3D tennis game for your phone. Coming soon.
 
 ## Studio
 
