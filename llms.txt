@@ -24,4 +24,4 @@ Every game is made in-house, from the first idea to launch, by the studio's own 
 - [Terms of service](https://nucoos.com/terms/)
 - Contact: support@nucoos.com
 - https://www.youtube.com/@nuco-games
-- https://play.google.com/store/apps/developer?id=Nuco+Games
+- https://play.google.com/store/apps/dev?id=4912749660811303728
