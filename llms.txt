@@ -11,11 +11,11 @@ Every game is made in-house, from the first idea to launch, by the studio's own 
 
 ## Games
 
+- [Cipherhand](https://nucoos.com/games/cipherhand/): An escape room mystery told in secret marks. Who drew one changes its meaning. Out now on Google Play.
 - [Racket Aces](https://nucoos.com/games/rallybeat/): Racket Aces is a fast 3D tennis game for your phone. Out now on Google Play.
 - [FlipGoal](https://nucoos.com/games/flipgoal/): FlipGoal is football pinball on a vertical pitch. Out now on Google Play and the App Store.
 - [Gatelith](https://nucoos.com/games/gatelith/): Gatelith is a calm, satisfying sliding block puzzle set in a torch-lit temple of painted stone. Out now on Google Play and the App Store.
 - [Nightglow Blocks](https://nucoos.com/games/nightglowblocks/): Nightglow Blocks is a falling-block color puzzle set in an old observatory. Coming soon.
-- [Cipherhand](https://nucoos.com/games/cipherhand/): An escape room mystery told in secret marks. Who drew one changes its meaning. Coming soon.
 
 ## Studio
 
