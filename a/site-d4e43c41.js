@@ -8,6 +8,11 @@
   };
   reveal([...document.querySelectorAll('.rv')]);
 
+  // iPhone and iPad visitors are not shown another platform's store button (App Store guideline 2.3.10: the game's
+  // "too old" notice and the App Store support address open these pages)
+  const apple = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  if (apple) for (const a of document.querySelectorAll('[data-store=android]')) a.remove();
+
   // ---- a game's share link (/games/<id>/?s=<source>, studio/core/growth.gd): every store button carries the source and
   // a phone goes straight to its own store, so tools/metrics can count installs per source (Play: utm_* in the install
   // referrer; App Store: ct campaign) ----
